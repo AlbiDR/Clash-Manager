@@ -59390,7 +59390,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:10.423Z",
+        "lastObservedAt": "2026-11-28T17:10:58.118Z",
         "failureClass": null
       },
       "2": {
@@ -59414,7 +59414,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:10.627Z",
+        "lastObservedAt": "2026-11-28T17:10:58.247Z",
         "failureClass": null
       },
       "3": {
@@ -59438,7 +59438,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:10.829Z",
+        "lastObservedAt": "2026-11-28T17:10:58.387Z",
         "failureClass": null
       },
       "4": {
@@ -59462,7 +59462,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:11.027Z",
+        "lastObservedAt": "2026-11-28T17:10:58.528Z",
         "failureClass": null
       },
       "5": {
@@ -59486,7 +59486,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:11.230Z",
+        "lastObservedAt": "2026-11-28T17:10:58.668Z",
         "failureClass": null
       },
       "6": {
@@ -59510,7 +59510,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:11.430Z",
+        "lastObservedAt": "2026-11-28T17:10:58.808Z",
         "failureClass": null
       },
       "7": {
@@ -59534,7 +59534,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:11.630Z",
+        "lastObservedAt": "2026-11-28T17:10:58.948Z",
         "failureClass": null
       },
       "8": {
@@ -59558,7 +59558,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:11.830Z",
+        "lastObservedAt": "2026-11-28T17:10:59.088Z",
         "failureClass": null
       },
       "9": {
@@ -59582,7 +59582,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:12.029Z",
+        "lastObservedAt": "2026-11-28T17:10:59.215Z",
         "failureClass": null
       },
       "10": {
@@ -59606,7 +59606,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:12.227Z",
+        "lastObservedAt": "2026-11-28T17:10:59.341Z",
         "failureClass": null
       },
       "11": {
@@ -59630,7 +59630,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:12.426Z",
+        "lastObservedAt": "2026-11-28T17:10:59.467Z",
         "failureClass": null
       },
       "12": {
@@ -59654,7 +59654,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:12.627Z",
+        "lastObservedAt": "2026-11-28T17:10:59.593Z",
         "failureClass": null
       },
       "13": {
@@ -59678,7 +59678,7 @@
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-11-28T08:24:12.828Z",
+        "lastObservedAt": "2026-11-28T17:10:59.719Z",
         "failureClass": null
       }
     }
@@ -514470,6 +514470,46 @@
         }
       },
       "eventId": "0eb33b2e2092b1381f5e2420a4ab81d25293b9cbfdc1ea7da55cdcd86614773e"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8228,
+      "previousEventId": "0eb33b2e2092b1381f5e2420a4ab81d25293b9cbfdc1ea7da55cdcd86614773e",
+      "cycleId": "nightly-cycle/2026-11-28",
+      "date": "2026-11-28",
+      "stage": 0,
+      "type": "CYCLE_EXECUTION_RECORDED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-11-28T17:09:40.197Z",
+      "contractFingerprint": null,
+      "payload": {
+        "execution": {
+          "checkout": {
+            "branch": "Nightly",
+            "sha": "2d8d8eb3e16ecfaf2ec5612a230705148dabe74e"
+          },
+          "controlPlane": {
+            "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
+            "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
+          },
+          "executionId": ".github/workflows/nightly-watchdog.yml:46168945303:1",
+          "runtime": {
+            "arch": "x64",
+            "node": "v24.22.3",
+            "platform": "linux",
+            "runnerImage": "ubuntu26",
+            "runnerOs": "Linux"
+          },
+          "schemaVersion": 1,
+          "workflow": {
+            "attempt": 1,
+            "name": "Nightly Watchdog",
+            "path": ".github/workflows/nightly-watchdog.yml",
+            "runId": "46168945303"
+          }
+        }
+      },
+      "eventId": "9a7e16803950476b9c12a9db63730dd23bf9551475a4af5b122f8bc8385f0286"
     }
   ],
   "cycles": {
@@ -533295,10 +533335,35 @@
             "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
             "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
           }
+        },
+        ".github/workflows/nightly-watchdog.yml:46168945303:1": {
+          "schemaVersion": 1,
+          "executionId": ".github/workflows/nightly-watchdog.yml:46168945303:1",
+          "workflow": {
+            "name": "Nightly Watchdog",
+            "path": ".github/workflows/nightly-watchdog.yml",
+            "runId": "46168945303",
+            "attempt": 1
+          },
+          "checkout": {
+            "branch": "Nightly",
+            "sha": "2d8d8eb3e16ecfaf2ec5612a230705148dabe74e"
+          },
+          "runtime": {
+            "node": "v24.22.3",
+            "platform": "linux",
+            "arch": "x64",
+            "runnerOs": "Linux",
+            "runnerImage": "ubuntu26"
+          },
+          "controlPlane": {
+            "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
+            "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
+          }
         }
       }
     }
   },
-  "eventCount": 8227,
-  "eventHead": "0eb33b2e2092b1381f5e2420a4ab81d25293b9cbfdc1ea7da55cdcd86614773e"
+  "eventCount": 8228,
+  "eventHead": "9a7e16803950476b9c12a9db63730dd23bf9551475a4af5b122f8bc8385f0286"
 }
