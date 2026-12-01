@@ -60343,21 +60343,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/01-hardening-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 16,
-            "reason": "intervention rate rose from 11% to 61%"
+            "currentStreak": 15,
+            "reason": "intervention rate rose from 11% to 60%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:44.715Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:21.310Z",
+        "failureClass": null
       },
       "2": {
         "date": "2026-12-01",
@@ -60365,21 +60368,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/02-verification-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 17,
-            "reason": "intervention rate rose from 15% to 45%"
+            "currentStreak": 16,
+            "reason": "intervention rate rose from 13% to 44%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:44.923Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:21.444Z",
+        "failureClass": null
       },
       "3": {
         "date": "2026-12-01",
@@ -60387,21 +60393,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/03-baseline-consolidation-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 17,
-            "reason": "intervention rate rose from 12% to 58%"
+            "currentStreak": 16,
+            "reason": "intervention rate rose from 12% to 57%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:45.128Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:21.585Z",
+        "failureClass": null
       },
       "4": {
         "date": "2026-12-01",
@@ -60409,21 +60418,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/04-optimization-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 20% to 44%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 19% to 43%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:45.336Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:21.724Z",
+        "failureClass": null
       },
       "5": {
         "date": "2026-12-01",
@@ -60431,21 +60443,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/05-documentation-readme-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 19% to 50%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 19% to 49%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:45.542Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:21.863Z",
+        "failureClass": null
       },
       "6": {
         "date": "2026-12-01",
@@ -60453,21 +60468,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/06-documentation-tsdoc-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 15% to 56%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 15% to 55%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:45.747Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.002Z",
+        "failureClass": null
       },
       "7": {
         "date": "2026-12-01",
@@ -60475,21 +60493,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/07-version-integrity-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 17% to 48%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 17% to 47%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:45.954Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.140Z",
+        "failureClass": null
       },
       "8": {
         "date": "2026-12-01",
@@ -60497,21 +60518,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/08-dependency-audit-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 11% to 43%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 11% to 42%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:46.160Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.282Z",
+        "failureClass": null
       },
       "9": {
         "date": "2026-12-01",
@@ -60519,21 +60543,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/09-refactor-proposals-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 17% to 53%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 19% to 51%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:46.366Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.420Z",
+        "failureClass": null
       },
       "10": {
         "date": "2026-12-01",
@@ -60541,21 +60568,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/10-apk-integrity-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 11% to 52%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 9% to 51%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:46.573Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.562Z",
+        "failureClass": null
       },
       "11": {
         "date": "2026-12-01",
@@ -60563,21 +60593,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/11-apk-optimization-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 17% to 50%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 17% to 49%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:46.780Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.710Z",
+        "failureClass": null
       },
       "12": {
         "date": "2026-12-01",
@@ -60585,21 +60618,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/12-apk-ux-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 19% to 52%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 19% to 51%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:46.985Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.849Z",
+        "failureClass": null
       },
       "13": {
         "date": "2026-12-01",
@@ -60607,21 +60643,24 @@
         "cycleId": "nightly-cycle/2026-12-01",
         "expectedAfterUtc": null,
         "deadlineUtc": null,
-        "state": "NO_OUTPUT",
+        "state": "EXPECTED",
         "evidence": {
           "coverageLog": ".github/nightly-logs/13-self-healing-protocol-coverage.log",
           "julesApiError": null,
           "health": {
             "verdict": "DEGRADING",
-            "currentStreak": 18,
-            "reason": "intervention rate rose from 9% to 48%"
+            "currentStreak": 17,
+            "reason": "intervention rate rose from 9% to 47%"
+          },
+          "notReached": {
+            "frontier": 0
           }
         },
         "dispatchAttempts": 0,
         "interventionAttempts": 0,
         "attempts": 0,
-        "lastObservedAt": "2026-12-01T03:25:47.190Z",
-        "failureClass": "NO_PUBLISHED_OUTPUT"
+        "lastObservedAt": "2026-12-01T16:36:22.987Z",
+        "failureClass": null
       }
     }
   },
@@ -524390,6 +524429,1554 @@
         }
       },
       "eventId": "163e1aaf4506b49e7c6a77852fb7a4f1cd86a35da78f004953afe0266710d5a2"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8405,
+      "previousEventId": "163e1aaf4506b49e7c6a77852fb7a4f1cd86a35da78f004953afe0266710d5a2",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 0,
+      "type": "CYCLE_EXECUTION_RECORDED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:35:02.546Z",
+      "contractFingerprint": null,
+      "payload": {
+        "execution": {
+          "checkout": {
+            "branch": "Nightly",
+            "sha": "78f303f2899954bd5d910665bcfba31d1ec83c46"
+          },
+          "controlPlane": {
+            "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
+            "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
+          },
+          "executionId": ".github/workflows/nightly-watchdog.yml:46692863269:1",
+          "runtime": {
+            "arch": "x64",
+            "node": "v24.22.3",
+            "platform": "linux",
+            "runnerImage": "ubuntu26",
+            "runnerOs": "Linux"
+          },
+          "schemaVersion": 1,
+          "workflow": {
+            "attempt": 1,
+            "name": "Nightly Watchdog",
+            "path": ".github/workflows/nightly-watchdog.yml",
+            "runId": "46692863269"
+          }
+        }
+      },
+      "eventId": "540d1880678d4021b544269308b6737bb5815ef0b4cf97701d3d5f218568a093"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8406,
+      "previousEventId": "540d1880678d4021b544269308b6737bb5815ef0b4cf97701d3d5f218568a093",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 1,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:19.465Z",
+      "contractFingerprint": "b8cc17977cd40f02490c220999b57dcbf99eb8b7a2175f40feb87a2655548621",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "3bb62bf8db55148f24fd8b58899ab92d0bfa39d920f46519d5388759d67b18a0"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8407,
+      "previousEventId": "3bb62bf8db55148f24fd8b58899ab92d0bfa39d920f46519d5388759d67b18a0",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 2,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:19.630Z",
+      "contractFingerprint": "b2e927ebff4e2ca5a343609133745d050f07d22fd9bf3e42481440c1d14079f0",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "9ea2faf092f5e074719037934dd4321ce34851c3947a390a6e67c3e53c4bd5a5"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8408,
+      "previousEventId": "9ea2faf092f5e074719037934dd4321ce34851c3947a390a6e67c3e53c4bd5a5",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 3,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:19.785Z",
+      "contractFingerprint": "8c32444005e6edf746eda3ca4e7e0dbe86a11a195765389a2f7db2cce85373e0",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "6338b5f8b054e56033dfabc7024529bc29d0ec4c8bb4cf3988323fa5d9bb7e17"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8409,
+      "previousEventId": "6338b5f8b054e56033dfabc7024529bc29d0ec4c8bb4cf3988323fa5d9bb7e17",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 4,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:19.931Z",
+      "contractFingerprint": "aa2c8988d1392624d60bb5e0229636b4e4503d27fc3a61008485cb2452cde7f5",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "bbb7772a49697a8f298f1172007f83cd85e655dd8800732e7d7767c5c786c9fe"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8410,
+      "previousEventId": "bbb7772a49697a8f298f1172007f83cd85e655dd8800732e7d7767c5c786c9fe",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 5,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.079Z",
+      "contractFingerprint": "cea68a5bbba1bd2cbc6d3bdfe2639f37f3935b571beab59f5da1501b1180b22d",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "e40d65c745925db3b69114356cfe8d61db4dccd11a50e6bc44d5f20a56234a94"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8411,
+      "previousEventId": "e40d65c745925db3b69114356cfe8d61db4dccd11a50e6bc44d5f20a56234a94",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 6,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.214Z",
+      "contractFingerprint": "a9f522cc73babe487aa3df1b083524daba64c0dd03c9e1b446dd4bd70c376bae",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "933c2e90df9f2ef5d1af960529359be3079ec686f942f0b76c7af02164c80c32"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8412,
+      "previousEventId": "933c2e90df9f2ef5d1af960529359be3079ec686f942f0b76c7af02164c80c32",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 7,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.350Z",
+      "contractFingerprint": "294f64f1358ef17af7639062d355427eaf3ce873f96ed18c821b7f7412d9219a",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "dcadab3a2b73318cde5fb9e80e263ff9037b55da3d112e6b13ca02533d7a6396"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8413,
+      "previousEventId": "dcadab3a2b73318cde5fb9e80e263ff9037b55da3d112e6b13ca02533d7a6396",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 8,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.486Z",
+      "contractFingerprint": "b865578f1a0b5d4e90f264b4dbb792c4d309c9bbea08fd314cf47cef940ff9b8",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "d89a4990e45792a3559a2cb90bca7ce83e968d0f88fbc3bde59bb1447d309cf9"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8414,
+      "previousEventId": "d89a4990e45792a3559a2cb90bca7ce83e968d0f88fbc3bde59bb1447d309cf9",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 9,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.623Z",
+      "contractFingerprint": "401ccac4d9a8ca083bc5492dd8958aca42a02d1f4857914b074fb6ad6b2e53f1",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "b68f43e2f2bb34b14684db4d59f842fbc737e47eb8bdd51052c050b146f8948a"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8415,
+      "previousEventId": "b68f43e2f2bb34b14684db4d59f842fbc737e47eb8bdd51052c050b146f8948a",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 10,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.757Z",
+      "contractFingerprint": "4f9b40864d05ffea731090b36800572dd7affedd8532fcd17c8ded8c9e2fbc12",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "02949c40fd588ef2e3a3b815596e754f15ed5575b3774895b741502c64e81b59"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8416,
+      "previousEventId": "02949c40fd588ef2e3a3b815596e754f15ed5575b3774895b741502c64e81b59",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 11,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:20.894Z",
+      "contractFingerprint": "63c0229fe16cf4c98e352282307edbee4830cff68ea2d93c5c967a1f5cbd30ea",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "d248961bf5a46cb26a08a9136e16c8397419b6a51feb8db1bc2f07fb9a69e222"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8417,
+      "previousEventId": "d248961bf5a46cb26a08a9136e16c8397419b6a51feb8db1bc2f07fb9a69e222",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 12,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:21.031Z",
+      "contractFingerprint": "f279dcd9fa3e895a0f76426a8bcab2381910b64ed4f8694d2c16ab7f8ec4ce04",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "98f52cb2fee7a94078f264929894afa82e11067f27b0e18ac54ad9e7576cb1a6"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8418,
+      "previousEventId": "98f52cb2fee7a94078f264929894afa82e11067f27b0e18ac54ad9e7576cb1a6",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 13,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/observer",
+      "recordedAt": "2026-12-01T16:36:21.166Z",
+      "contractFingerprint": "df81a67e6d78a129caa22f2d9d3499a9aaf33de1a9f9c7718ff860013b7a86e1",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": "NO_PUBLISHED_OUTPUT",
+          "interventionAttempts": 0,
+          "state": "NO_OUTPUT"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "notReached": {
+                "frontier": 0
+              }
+            }
+          },
+          "failureClass": null,
+          "state": "EXPECTED"
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "NO_OUTPUT",
+          "name": "OBSERVATION_UPDATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "44a5ac8157ff22bf449619d6169473aaf97dc8fe8e2e1c03a7db41a3708e8e78"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8419,
+      "previousEventId": "44a5ac8157ff22bf449619d6169473aaf97dc8fe8e2e1c03a7db41a3708e8e78",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 1,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:21.310Z",
+      "contractFingerprint": "b8cc17977cd40f02490c220999b57dcbf99eb8b7a2175f40feb87a2655548621",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 15,
+                "reason": "intervention rate rose from 11% to 60%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "facb292d1e00a8ecc91d1964323e2f840c5b74f767d8176a6d68ddde75010440"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8420,
+      "previousEventId": "facb292d1e00a8ecc91d1964323e2f840c5b74f767d8176a6d68ddde75010440",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 2,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:21.444Z",
+      "contractFingerprint": "b2e927ebff4e2ca5a343609133745d050f07d22fd9bf3e42481440c1d14079f0",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 16,
+                "reason": "intervention rate rose from 13% to 44%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "ccb1ed7df4ccbc7927922fe2c56acd813439c32a196f5b9f4fb19e1f6d37576e"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8421,
+      "previousEventId": "ccb1ed7df4ccbc7927922fe2c56acd813439c32a196f5b9f4fb19e1f6d37576e",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 3,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:21.585Z",
+      "contractFingerprint": "8c32444005e6edf746eda3ca4e7e0dbe86a11a195765389a2f7db2cce85373e0",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 16,
+                "reason": "intervention rate rose from 12% to 57%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "f85695f75a8ad29d130e32bca2f2efb1e836458b107f0208bae77f2edf914d10"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8422,
+      "previousEventId": "f85695f75a8ad29d130e32bca2f2efb1e836458b107f0208bae77f2edf914d10",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 4,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:21.724Z",
+      "contractFingerprint": "aa2c8988d1392624d60bb5e0229636b4e4503d27fc3a61008485cb2452cde7f5",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 19% to 43%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "17a3774cf04b0439f90f581a7e4c3713a0bede332ef6714a74dd52f6ea2be169"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8423,
+      "previousEventId": "17a3774cf04b0439f90f581a7e4c3713a0bede332ef6714a74dd52f6ea2be169",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 5,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:21.863Z",
+      "contractFingerprint": "cea68a5bbba1bd2cbc6d3bdfe2639f37f3935b571beab59f5da1501b1180b22d",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 19% to 49%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "95e36960fea1f8a79001b9f919a2f74076728c7dc44fef7fad4d32cd649bd300"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8424,
+      "previousEventId": "95e36960fea1f8a79001b9f919a2f74076728c7dc44fef7fad4d32cd649bd300",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 6,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.002Z",
+      "contractFingerprint": "a9f522cc73babe487aa3df1b083524daba64c0dd03c9e1b446dd4bd70c376bae",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 15% to 55%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "0ca82a5ece9757d312a2e7a1715e20068df421e901521b65eea9f827d555d58b"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8425,
+      "previousEventId": "0ca82a5ece9757d312a2e7a1715e20068df421e901521b65eea9f827d555d58b",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 7,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.140Z",
+      "contractFingerprint": "294f64f1358ef17af7639062d355427eaf3ce873f96ed18c821b7f7412d9219a",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 17% to 47%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "c0daa6f3ad49368681bd9a68cc7b0ef432df185a379ac2cf1d16e68814fe4af3"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8426,
+      "previousEventId": "c0daa6f3ad49368681bd9a68cc7b0ef432df185a379ac2cf1d16e68814fe4af3",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 8,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.282Z",
+      "contractFingerprint": "b865578f1a0b5d4e90f264b4dbb792c4d309c9bbea08fd314cf47cef940ff9b8",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 11% to 42%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "f53a176b286abe305770303f354f55d7298fb3ea8558b75a24b5013328c04eab"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8427,
+      "previousEventId": "f53a176b286abe305770303f354f55d7298fb3ea8558b75a24b5013328c04eab",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 9,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.420Z",
+      "contractFingerprint": "401ccac4d9a8ca083bc5492dd8958aca42a02d1f4857914b074fb6ad6b2e53f1",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 19% to 51%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "862daa74d7888cf9b50eb148d40ddfbba6b1cc0ff2344d1a4599aab029f70850"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8428,
+      "previousEventId": "862daa74d7888cf9b50eb148d40ddfbba6b1cc0ff2344d1a4599aab029f70850",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 10,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.562Z",
+      "contractFingerprint": "4f9b40864d05ffea731090b36800572dd7affedd8532fcd17c8ded8c9e2fbc12",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 9% to 51%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "fbd2f9c262a995fd532f8efbf244215b92f807f005459b62203ed496f93b23cd"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8429,
+      "previousEventId": "fbd2f9c262a995fd532f8efbf244215b92f807f005459b62203ed496f93b23cd",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 11,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.710Z",
+      "contractFingerprint": "63c0229fe16cf4c98e352282307edbee4830cff68ea2d93c5c967a1f5cbd30ea",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 17% to 49%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "97ff5ef3a42bd9170c1a9f6049103b7f4f96b1ce033b207a8be66f4c86afae1a"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8430,
+      "previousEventId": "97ff5ef3a42bd9170c1a9f6049103b7f4f96b1ce033b207a8be66f4c86afae1a",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 12,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.849Z",
+      "contractFingerprint": "f279dcd9fa3e895a0f76426a8bcab2381910b64ed4f8694d2c16ab7f8ec4ce04",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 19% to 51%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "aa6373e5e9dd1f0c0f1f4b4e0f00cc7723a9139cb169ce493cbe1353e9557bcb"
+    },
+    {
+      "schemaVersion": 1,
+      "sequence": 8431,
+      "previousEventId": "aa6373e5e9dd1f0c0f1f4b4e0f00cc7723a9139cb169ce493cbe1353e9557bcb",
+      "cycleId": "nightly-cycle/2026-12-01",
+      "date": "2026-12-01",
+      "stage": 13,
+      "type": "STAGE_ENTRY_UPDATED",
+      "source": "nightly-watchdog/health",
+      "recordedAt": "2026-12-01T16:36:22.987Z",
+      "contractFingerprint": "df81a67e6d78a129caa22f2d9d3499a9aaf33de1a9f9c7718ff860013b7a86e1",
+      "payload": {
+        "after": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "before": {
+          "attempts": 0,
+          "dispatchAttempts": 0,
+          "failureClass": null,
+          "interventionAttempts": 0,
+          "state": "EXPECTED"
+        },
+        "requested": {
+          "evidence": {
+            "removed": [],
+            "set": {
+              "health": {
+                "currentStreak": 17,
+                "reason": "intervention rate rose from 9% to 47%",
+                "verdict": "DEGRADING"
+              }
+            }
+          }
+        },
+        "rules": [
+          {
+            "failureClassGuarded": false,
+            "id": "TAGGED_MERGE_IS_DURABLE",
+            "outcome": "NOT_APPLICABLE",
+            "stateGuarded": false
+          },
+          {
+            "id": "EVIDENCE_ACCUMULATES",
+            "outcome": "APPLIED"
+          }
+        ],
+        "transition": {
+          "from": "EXPECTED",
+          "name": "HEALTH_EVALUATED",
+          "to": "EXPECTED"
+        }
+      },
+      "eventId": "3e0f6f38e2fa6d25c0403b17ec6a400a6e9d746b5c68b3f06eed62b181735887"
     }
   ],
   "cycles": {
@@ -543436,10 +545023,35 @@
             "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
             "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
           }
+        },
+        ".github/workflows/nightly-watchdog.yml:46692863269:1": {
+          "schemaVersion": 1,
+          "executionId": ".github/workflows/nightly-watchdog.yml:46692863269:1",
+          "workflow": {
+            "name": "Nightly Watchdog",
+            "path": ".github/workflows/nightly-watchdog.yml",
+            "runId": "46692863269",
+            "attempt": 1
+          },
+          "checkout": {
+            "branch": "Nightly",
+            "sha": "78f303f2899954bd5d910665bcfba31d1ec83c46"
+          },
+          "runtime": {
+            "node": "v24.22.3",
+            "platform": "linux",
+            "arch": "x64",
+            "runnerOs": "Linux",
+            "runnerImage": "ubuntu26"
+          },
+          "controlPlane": {
+            "registryDigest": "f28c46cb5ffe27c89e2fdd3ded80a710b466823dce96edb297a4caef9dd9c4a7",
+            "workflowDigest": "5273c6bfa3dcd2c58bc760387ea601fa5e50354e3428a9e5e135626bd0827226"
+          }
         }
       }
     }
   },
-  "eventCount": 8404,
-  "eventHead": "163e1aaf4506b49e7c6a77852fb7a4f1cd86a35da78f004953afe0266710d5a2"
+  "eventCount": 8431,
+  "eventHead": "3e0f6f38e2fa6d25c0403b17ec6a400a6e9d746b5c68b3f06eed62b181735887"
 }
